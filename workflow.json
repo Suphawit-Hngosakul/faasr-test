@@ -1,0 +1,31 @@
+{
+  "FunctionInvoke": "start",
+  "WorkflowName": "faasr-test-workflow",
+  "DefaultDataStore": "MyDataStore",
+  "ActionList": {
+    "start": {
+      "FaaSServer": "MyGitHubServer",
+      "FunctionName": "hello_faasr",
+      "Type": "Python",
+      "Arguments": {
+        "name": "world"
+      },
+      "InvokeNext": []
+    }
+  },
+  "ComputeServers": {
+    "MyGitHubServer": {
+      "FaaSType": "GitHubActions",
+      "UserName": "Suphawit-Hngosakul",
+      "ActionRepoName": "faasr-test"
+    }
+  },
+  "DataStores": {
+    "MyDataStore": {
+      "Bucket": "faasr-test-bucket"
+    }
+  },
+  "FunctionGitRepo": {
+    "hello_faasr": "Suphawit-Hngosakul/faasr-test/example.py"
+  }
+}
