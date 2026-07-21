@@ -2,6 +2,7 @@
   "FunctionInvoke": "start",
   "WorkflowName": "faasr-test-workflow",
   "DefaultDataStore": "MyDataStore",
+  "FaaSrLog": "FaaSrLog",
   "ActionList": {
     "start": {
       "FaaSServer": "MyGitHubServer",
